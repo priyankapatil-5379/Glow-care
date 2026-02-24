@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowCare | Nature-Inspired Ingredient Luxury</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css?v=5.0">
+</head>
+
+<body>
+
+    <!-- UTILITY BAR -->
+    <div class="utility-bar">
+        <div class="container utility-content">
+            <div class="utility-left">India's Leading Nature-Inspired Brand</div>
+            <div class="utility-right">
+                <a href="#"><i data-lucide="search"></i> Search</a>
+                <a href="#"><i data-lucide="user"></i> Account</a>
+                <a href="#"><i data-lucide="heart"></i> Wishlist</a>
+                <a href="#"><i data-lucide="shopping-cart"></i> Cart (0)</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN NAVBAR -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="nav-links-left">
+                <a href="#">Best Sellers</a>
+                <a href="#">New Launches</a>
+            </div>
+            <a href="index.html" class="logo">Natural<span>Glow</span></a>
+            <div class="nav-links-right">
+                <a href="#">Shop All</a>
+                <a href="#">Our Story</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SLIDER SECTION -->
+    <header class="hero-slider">
+        <div class="video-container">
+            <div class="hero-overlay"></div>
+            <video autoplay loop muted playsinline class="hero-video">
+                <source
+                    src="https://assets.mixkit.co/videos/preview/mixkit-beautiful-woman-applying-creams-on-her-face-34440-large.mp4"
+                    type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-text">
+            <h2>Harness the Power <br>of Nature</h2>
+            <p>Clinically proven natural care for your hair, skin, and body.</p>
+            <a href="#" class="btn-shop">Shop the Collection</a>
+        </div>
+    </header>
+
+    <!-- PRODUCT CATEGORY TABS -->
+    <section class="category-tabs">
+        <div class="container">
+            <div class="tab-selectors">
+                <button class="tab-btn active" data-category="hair">Hair</button>
+                <button class="tab-btn" data-category="skin">Skin</button>
+                <button class="tab-btn" data-category="body">Body</button>
+            </div>
+
+            <div class="tab-content" id="product-grid">
+                <!-- Products will be dynamically populated or filtered here -->
+                <div class="product-grid" id="hair-grid">
+                    <div class="product-item" data-category="hair">
+                        <div class="product-image">🧴</div>
+                        <div class="product-details">
+                            <span class="product-tag">Bestseller</span>
+                            <h3>Anti-Hairfall Shampoo</h3>
+                            <p>Rosemary + Redensyl</p>
+                            <div class="price">₹499 <span class="old-price">₹599</span></div>
+                            <button class="btn-add">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-item" data-category="hair">
+                        <div class="product-image">🧅</div>
+                        <div class="product-details">
+                            <h3>Onion Hair Oil</h3>
+                            <p>Bhringraj + Sesame</p>
+                            <div class="price">₹399 <span class="old-price">₹449</span></div>
+                            <button class="btn-add">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-item" data-category="hair">
+                        <div class="product-image">🌾</div>
+                        <div class="product-details">
+                            <h3>Rice Spa Mask</h3>
+                            <p>Fermented Rice Water</p>
+                            <div class="price">₹549 <span class="old-price">₹699</span></div>
+                            <button class="btn-add">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW LAUNCHES / SLIDER -->
+    <section class="new-launches">
+        <div class="container">
+            <h2 class="section-title">New Launches</h2>
+            <div class="horizontal-scroll">
+                <div class="launch-item">
+                    <div class="launch-img">💦</div>
+                    <h4>Aqua Gel Moisturizer</h4>
+                    <button class="btn-view">Explore</button>
+                </div>
+                <div class="launch-item">
+                    <div class="launch-img">🥥</div>
+                    <h4>Deep Moisture Lotion</h4>
+                    <button class="btn-view">Explore</button>
+                </div>
+                <div class="launch-item">
+                    <div class="launch-img">🍋</div>
+                    <h4>Vitamin C Facewash</h4>
+                    <button class="btn-view">Explore</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AWESOME OUTCOMES (Testimonials) -->
+    <section class="outcomes">
+        <div class="container">
+            <h2 class="section-title">Awesome Outcomes</h2>
+            <div class="outcomes-grid">
+                <div class="outcome-card">
+                    <p>"Naturali's Onion Shampoo stopped my hair fall in just 2 weeks. Truly satisfied!"</p>
+                    <div class="user-info">- Sakshi</div>
+                </div>
+                <div class="outcome-card">
+                    <p>"The Rosemary range definitely works. My hair feels thicker and much softer now."</p>
+                    <div class="user-info">- Mahevish</div>
+                </div>
+                <div class="outcome-card">
+                    <p>"The best glow moisturizer I've ever used. Non-sticky and very effective."</p>
+                    <div class="user-info">- Ankita</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-logo">Natural<span>Glow</span></div>
+                <div class="footer-search">
+                    <input type="email" placeholder="Subscribe for skincare tips">
+                    <button>Join</button>
+                </div>
+            </div>
+            <div class="footer-main">
+                <div class="footer-col">
+                    <h4>Collections</h4>
+                    <a href="#">Hair Care</a>
+                    <a href="#">Skin Care</a>
+                    <a href="#">Face Care</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Brand</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Awesome Outcomes</a>
+                    <a href="#">Contact Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Shipping Policy</a>
+                    <a href="#">T&Cs</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 NaturalGlow.in | Inspired by Nature.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
